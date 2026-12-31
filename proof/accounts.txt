@@ -1,0 +1,7 @@
+uid=1003(ali349) gid=1004(sales349) groups=1004(sales349)
+uid=1004(sara349) gid=1004(sales349) groups=1004(sales349)
+uid=1005(omar349) gid=1005(hr349) groups=1005(hr349)
+uid=1006(zara349) gid=1005(hr349) groups=1005(hr349)
+drwx------ 2 root root     4096 Dec 31 15:23 /srv/backups
+drwxrws--- 2 root hr349    4096 Dec 31 15:23 /srv/hr349
+drwxrws--- 2 root sales349 4096 Dec 31 15:23 /srv/sales349
