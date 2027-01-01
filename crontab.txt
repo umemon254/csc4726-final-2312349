@@ -1,0 +1,2 @@
+30 2 * * * /home/uzair/csc4726-final-2312349/backup.sh sales349
+30 2 * * * /home/uzair/csc4726-final-2312349/backup.sh hr349
