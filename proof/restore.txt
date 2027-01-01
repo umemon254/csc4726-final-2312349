@@ -1,0 +1,5 @@
+total 0
+total 4
+-rw-rw---- 1 ali349 sales349 33 Jan  1 12:05 target.txt
+sales target 100
+checked by sara
